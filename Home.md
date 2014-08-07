@@ -91,8 +91,6 @@ forever restart index.js
 forever restart monitor.js (if applicable)
 ```
 
-Hubot alternative: george dsfeed deploy
-
 Logs:
 
 ```
@@ -108,15 +106,16 @@ forever restart index.js
 forever restart monitor.js (if applicable)
 ```
 
-Hubot alternatives: 
-* george dsfeed restart-servers
-* george dsfeed restart-vpn 
-
 Command reference:
 
 ```
 forever --help
 ```
+
+Hubot Command reference:
+
+@george dsfeed <command>
+The commands are, deploy -> pulls the latest code from master branch and restarts server restart-servers -> restarts the web server & monitor script restart-vpn -> in the event the monitor script fails, this will force restart the vpn. Note, you will probably have to also restart the servers in order for them to reconnect.
 
 ## Installation - Local Machine
 
