@@ -24,3 +24,16 @@ Upon page load, the box component JS will automatically detect it, determine how
 `var image = '<img src="' + reportback.src + '" />';`
 
 `updateBox('reportback-image', image, $('.slide-reportbacks'));`
+
+# Counters
+To create a new counter add a <ul> to your section with the class "counter" and a custom ID. For example, 
+
+```
+<ul class="counter" id="member_counter">
+```
+
+Next goto your slides update function and call the updateCounter function. You should supply it a *string* for the number to display (convert an int to a string with toString()) and a jquery object which references the counter by its unique ID. 
+
+```
+updateCounter(totalMembers, $('#member_counter'));
+```
