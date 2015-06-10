@@ -4,7 +4,7 @@ This project displays activity across the DoSomething.org web and mobile service
 
 ## Installation 
 
-- Grab a copy of foreman (Helps simulate the Heroku environment)  
+- Grab a copy of foreman as it simulates the Heroku environment (https://github.com/ddollar/foreman)
 - npm install 
 - Grab the local environment variables (variables.env) from <insert location I should put this>, keep this file in the base directory
 
